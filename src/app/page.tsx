@@ -113,23 +113,24 @@ export default function HomePage() {
                   <div
                     key={department.id}
                     className="flex items-center justify-between rounded-2xl border border-white/10 bg-white/5 px-4 py-3"
-                    style={{ borderLeftColor: department.color, borderLeftWidth: 4 }}
+                    style={{ borderLeftColor: department.color, borderLeftWidth: 5 }}
                   >
                     <div className="flex items-center gap-4">
                       <span
-                        className="pulse-ring relative flex h-12 w-12 items-center justify-center rounded-2xl"
+                        className="pulse-ring relative h-14 w-14 shrink-0 rounded-full overflow-hidden p-1 aspect-square"
                         style={{ backgroundColor: department.color }}
                       >
                         <Image
                           src={department.logo}
                           alt={`${department.name} logo`}
-                          width={28}
-                          height={28}
+                          fill
+                          className="object-cover object-center scale-[0.90]"
+                          sizes="56px"
+                          priority={false}
                         />
                       </span>
-                      <div>
-                        <p className="text-sm font-semibold text-white">{department.name}</p>
-                        <p className="text-xs text-white/60">{department.color}</p>
+                      <div className="min-w-0">
+                        <p className="text-sm font-semibold text-white break-words leading-tight">{department.name}</p>
                       </div>
                     </div>
                     <span className="text-xs uppercase tracking-[0.25em] text-white/60">
