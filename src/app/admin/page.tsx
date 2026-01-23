@@ -101,24 +101,24 @@ export default function AdminPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-white">
+    <div className="min-h-screen bg-slate-950 text-white">
       <SiteHeader />
       <main className="gradient-hero">
         <section className="mx-auto w-full max-w-5xl px-6 pb-24 pt-16">
           <div className="glass-card rounded-3xl p-8">
             <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
               <div>
-                <h1 className="text-2xl font-semibold text-slate-900 dark:text-white">
+                <h1 className="text-2xl font-semibold text-white">
                   Admin Dashboard ICON 2026
                 </h1>
-                <p className="text-sm text-slate-600 dark:text-white/60">
+                <p className="text-sm text-white/60">
                   Kelola perolehan medali untuk setiap cabang.
                 </p>
               </div>
               {user ? (
                 <button
                   onClick={handleLogout}
-                  className="rounded-full border border-slate-200/60 bg-white/70 px-5 py-2 text-sm text-slate-600 transition hover:border-slate-300 dark:border-white/20 dark:bg-white/10 dark:text-white/80"
+                  className="rounded-full border border-white/20 bg-white/10 px-5 py-2 text-sm text-white/80 transition hover:border-white/40"
                 >
                   Logout
                 </button>
@@ -126,10 +126,10 @@ export default function AdminPage() {
             </div>
 
             {authLoading ? (
-              <p className="mt-10 text-sm text-slate-600 dark:text-white/60">Memuat autentikasi...</p>
+              <p className="mt-10 text-sm text-white/60">Memuat autentikasi...</p>
             ) : user ? (
               <div className="mt-8 space-y-6">
-                <div className="rounded-2xl border border-slate-200/60 bg-white/60 p-4 text-sm text-slate-600 dark:border-white/10 dark:bg-white/5 dark:text-white/70">
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-white/70">
                   Progres input medali: {completion.completed} / {completion.total}
                 </div>
                 <div className="space-y-5">
@@ -138,20 +138,20 @@ export default function AdminPage() {
                     return (
                       <div
                         key={event.id}
-                        className="rounded-2xl border border-slate-200/60 bg-white/60 p-5 dark:border-white/10 dark:bg-white/5"
+                        className="rounded-2xl border border-white/10 bg-white/5 p-5"
                       >
                         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
                           <div>
-                            <h2 className="text-base font-semibold text-slate-900 dark:text-white">
+                            <h2 className="text-base font-semibold text-white">
                               {event.name}
                             </h2>
-                            <p className="text-xs text-slate-500 dark:text-white/60">
+                            <p className="text-xs text-white/60">
                               {event.date} • {event.category}
                             </p>
                           </div>
                           <button
                             onClick={() => handleSave(event.id, existing)}
-                            className="rounded-full border border-slate-200/60 bg-white/70 px-4 py-2 text-xs text-slate-600 transition hover:border-slate-300 disabled:cursor-not-allowed dark:border-white/20 dark:bg-white/10 dark:text-white/80 dark:hover:border-white/40"
+                            className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs text-white/80 transition hover:border-white/40 disabled:cursor-not-allowed"
                             disabled={saving[event.id]}
                           >
                             {saving[event.id] ? "Menyimpan..." : "Simpan hasil"}
@@ -162,11 +162,11 @@ export default function AdminPage() {
                             (medal) => (
                               <label
                                 key={medal}
-                                className="flex flex-col gap-2 text-xs text-slate-500 dark:text-white/70"
+                                className="flex flex-col gap-2 text-xs text-white/70"
                               >
                                 {medalLabels[medal]}
                                 <select
-                                  className="rounded-xl border border-slate-200/60 bg-white/70 px-3 py-2 text-sm text-slate-700 dark:border-white/10 dark:bg-slate-950/60 dark:text-white"
+                                  className="rounded-xl border border-white/10 bg-slate-950/60 px-3 py-2 text-sm text-white"
                                   value={existing[medal] ?? ""}
                                   onChange={(changeEvent) => {
                                     const value = changeEvent.target.value;
@@ -201,26 +201,26 @@ export default function AdminPage() {
             ) : (
               <form
                 onSubmit={handleLogin}
-                className="mt-10 grid gap-4 rounded-2xl border border-slate-200/60 bg-white/70 p-6 md:max-w-md dark:border-white/10 dark:bg-white/5"
+                className="mt-10 grid gap-4 rounded-2xl border border-white/10 bg-white/5 p-6 md:max-w-md"
               >
                 <div>
-                  <label className="text-xs text-slate-500 dark:text-white/60">Email admin</label>
+                  <label className="text-xs text-white/60">Email admin</label>
                   <input
                     type="email"
                     value={email}
                     onChange={(event) => setEmail(event.target.value)}
-                    className="mt-2 w-full rounded-xl border border-slate-200/60 bg-white px-4 py-2 text-sm text-slate-700 dark:border-white/10 dark:bg-slate-950/60 dark:text-white"
+                    className="mt-2 w-full rounded-xl border border-white/10 bg-slate-950/60 px-4 py-2 text-sm text-white"
                     placeholder="admin@itg.ac.id"
                     required
                   />
                 </div>
                 <div>
-                  <label className="text-xs text-slate-500 dark:text-white/60">Password</label>
+                  <label className="text-xs text-white/60">Password</label>
                   <input
                     type="password"
                     value={password}
                     onChange={(event) => setPassword(event.target.value)}
-                    className="mt-2 w-full rounded-xl border border-slate-200/60 bg-white px-4 py-2 text-sm text-slate-700 dark:border-white/10 dark:bg-slate-950/60 dark:text-white"
+                    className="mt-2 w-full rounded-xl border border-white/10 bg-slate-950/60 px-4 py-2 text-sm text-white"
                     placeholder="••••••••"
                     required
                   />
@@ -230,7 +230,7 @@ export default function AdminPage() {
                 ) : null}
                 <button
                   type="submit"
-                  className="rounded-full border border-slate-200/60 bg-white/70 px-5 py-2 text-sm text-slate-600 transition hover:border-slate-300 dark:border-white/20 dark:bg-white/10 dark:text-white/80 dark:hover:border-white/40"
+                  className="rounded-full border border-white/20 bg-white/10 px-5 py-2 text-sm text-white/80 transition hover:border-white/40"
                 >
                   Login Admin
                 </button>
