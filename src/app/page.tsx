@@ -71,7 +71,7 @@ export default function HomePage() {
                 ICON 2026
               </span>
               <h1 className="text-4xl font-semibold leading-tight md:text-5xl">
-                Standings Olimpiade Antar Prodi ITG dalam satu dashboard modern.
+                Standings ITG Campus Olympic Network (ICON).
               </h1>
               <p className="text-lg text-white/70">
                 ITG Campus Olympic Network (ICON) menyatukan 5 program studi
