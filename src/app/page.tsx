@@ -115,6 +115,7 @@ export default function HomePage() {
                   <div
                     key={department.id}
                     className="flex items-center justify-between rounded-2xl border border-slate-200/60 bg-white/60 px-4 py-3 dark:border-white/10 dark:bg-white/5"
+                    style={{ borderLeftColor: department.color, borderLeftWidth: 4 }}
                   >
                     <div className="flex items-center gap-4">
                       <span
@@ -168,9 +169,13 @@ export default function HomePage() {
                   <div
                     key={department.id}
                     className="flex flex-col gap-4 rounded-2xl border border-slate-200/60 bg-white/60 px-5 py-4 md:flex-row md:items-center md:justify-between dark:border-white/10 dark:bg-white/5"
+                    style={{ borderLeftColor: department.color, borderLeftWidth: 5 }}
                   >
                     <div className="flex items-center gap-4">
-                      <div className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200/60 bg-white/70 text-sm font-semibold text-slate-700 dark:border-white/20 dark:bg-white/10 dark:text-white">
+                      <div
+                        className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200/60 text-sm font-semibold text-slate-700 dark:border-white/20 dark:text-white"
+                        style={{ backgroundColor: `${department.color}33` }}
+                      >
                         {index + 1}
                       </div>
                       <div>

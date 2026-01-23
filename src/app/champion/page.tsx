@@ -61,11 +61,16 @@ export default function ChampionPage() {
 
     return sorted[0];
   }, [results]);
+  const championStyle = champion
+    ? {
+        background: `radial-gradient(circle at top, ${champion.color}33, transparent 55%), linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.7))`,
+      }
+    : undefined;
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-white">
       <SiteHeader />
-      <main className="gradient-hero">
+      <main className="gradient-hero" style={isComplete ? championStyle : undefined}>
         <section className="mx-auto w-full max-w-5xl px-6 pb-24 pt-16">
           <div className="glass-card rounded-3xl p-10 text-center">
             <p className="text-xs uppercase tracking-[0.4em] text-slate-500 dark:text-white/60">
