@@ -61,7 +61,6 @@ export default function ChampionPage() {
 
     return sorted[0];
   }, [results]);
-
   const championStyle = champion
     ? {
         background: `radial-gradient(circle at top, ${champion.color}33, transparent 55%), linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.7))`,
