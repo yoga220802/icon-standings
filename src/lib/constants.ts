@@ -17,10 +17,10 @@ export type EventItem = {
 
 export const departments: Department[] = [
   {
-    id: "teknik-sipil",
-    name: "Teknik Sipil",
-    color: "#ef4444",
-    textColor: "text-red-500",
+    id: "arsitektur",
+    name: "Arsitektur",
+    color: "#a16207",
+    textColor: "text-amber-600",
     logo: "/logos/logo-putih-itg-512.png",
   },
   {
@@ -45,10 +45,10 @@ export const departments: Department[] = [
     logo: "/logos/logo-putih-itg-512.png",
   },
   {
-    id: "arsitektur",
-    name: "Arsitektur",
-    color: "#a16207",
-    textColor: "text-amber-600",
+    id: "teknik-sipil",
+    name: "Teknik Sipil",
+    color: "#ef4444",
+    textColor: "text-red-500",
     logo: "/logos/logo-putih-itg-512.png",
   },
 ];
