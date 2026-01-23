@@ -67,19 +67,25 @@ export default function ChampionPage() {
       }
     : undefined;
 
+  const championStyle = champion
+    ? {
+        background: `radial-gradient(circle at top, ${champion.color}33, transparent 55%), linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.7))`,
+      }
+    : undefined;
+
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-white">
+    <div className="min-h-screen bg-slate-950 text-white">
       <SiteHeader />
       <main className="gradient-hero" style={isComplete ? championStyle : undefined}>
         <section className="mx-auto w-full max-w-5xl px-6 pb-24 pt-16">
           <div className="glass-card rounded-3xl p-10 text-center">
-            <p className="text-xs uppercase tracking-[0.4em] text-slate-500 dark:text-white/60">
+            <p className="text-xs uppercase tracking-[0.4em] text-white/60">
               Juara Umum ICON 2026
             </p>
             {isComplete && champion ? (
               <div className="mt-8 space-y-6">
                 <div
-                  className="mx-auto flex h-28 w-28 items-center justify-center rounded-full border border-slate-200/60 dark:border-white/20"
+                  className="mx-auto flex h-28 w-28 items-center justify-center rounded-full border border-white/20"
                   style={{ backgroundColor: champion.color }}
                 >
                   <Image
@@ -89,47 +95,47 @@ export default function ChampionPage() {
                     height={60}
                   />
                 </div>
-                <h1 className="text-3xl font-semibold text-slate-900 dark:text-white md:text-4xl">
+                <h1 className="text-3xl font-semibold text-white md:text-4xl">
                   {champion.name}
                 </h1>
-                <p className="text-lg text-slate-600 dark:text-white/70">
+                <p className="text-lg text-white/70">
                   Mengumpulkan total {champion.points} poin dengan {champion.gold}
                   {" "}emas, {champion.silver} perak, dan {champion.bronze} perunggu.
                 </p>
-                <p className="text-sm text-slate-500 dark:text-white/60">
+                <p className="text-sm text-white/60">
                   Selamat! Program studi ini resmi menjadi juara umum ICON 2026.
                 </p>
               </div>
             ) : (
               <div className="mt-8 space-y-6">
-                <h1 className="text-3xl font-semibold text-slate-900 dark:text-white md:text-4xl">
+                <h1 className="text-3xl font-semibold text-white md:text-4xl">
                   Menunggu Semua Hasil Pertandingan
                 </h1>
-                <p className="text-lg text-slate-600 dark:text-white/70">
+                <p className="text-lg text-white/70">
                   Juara umum hanya diumumkan jika seluruh cabang sudah diinput.
                   Selama proses berlangsung, berikut sistem penentuan juara umum.
                 </p>
                 <div className="grid gap-4 text-left md:grid-cols-2">
-                  <div className="rounded-2xl border border-slate-200/60 bg-white/60 p-5 dark:border-white/10 dark:bg-white/5">
-                    <h2 className="text-base font-semibold text-slate-900 dark:text-white">
+                  <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
+                    <h2 className="text-base font-semibold text-white">
                       Akumulasi Poin
                     </h2>
-                    <p className="mt-2 text-sm text-slate-600 dark:text-white/70">
+                    <p className="mt-2 text-sm text-white/70">
                       Emas = 5 poin, Perak = 3 poin, Perunggu = 1 poin. Total poin
                       dari semua cabang menentukan posisi akhir.
                     </p>
                   </div>
-                  <div className="rounded-2xl border border-slate-200/60 bg-white/60 p-5 dark:border-white/10 dark:bg-white/5">
-                    <h2 className="text-base font-semibold text-slate-900 dark:text-white">
+                  <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
+                    <h2 className="text-base font-semibold text-white">
                       Aturan Tie-breaker
                     </h2>
-                    <p className="mt-2 text-sm text-slate-600 dark:text-white/70">
+                    <p className="mt-2 text-sm text-white/70">
                       Jika poin sama, jumlah emas, perak, dan perunggu terbanyak
                       menjadi penentu.
                     </p>
                   </div>
                 </div>
-                <p className="text-sm text-slate-500 dark:text-white/60">
+                <p className="text-sm text-white/60">
                   Admin akan mengumumkan juara umum segera setelah semua hasil
                   resmi masuk.
                 </p>

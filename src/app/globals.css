@@ -1,10 +1,6 @@
 @import "tailwindcss";
 
 :root {
-  color-scheme: light;
-}
-
-.dark {
   color-scheme: dark;
 }
 
@@ -24,11 +20,6 @@ body {
   box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
 }
 
-.light .glass-card,
-.light .gradient-hero {
-  background: linear-gradient(135deg, rgba(248, 250, 252, 0.95), rgba(226, 232, 240, 0.8));
-  color: #0f172a;
-}
 
 .pulse-ring {
   position: relative;
