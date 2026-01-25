@@ -70,24 +70,17 @@ export const events: EventItem[] = [
   },
   {
     id: "badminton",
-    name: "Badminton: Tunggal",
-    date: "Senin, 26 Januari 2026",
-    category: "Olahraga",
-    notes: "Sub cabang Badminton 1",
-  },
-  {
-    id: "badminton-ganda-putra",
     name: "Badminton: Ganda Putra",
     date: "Senin, 26 Januari 2026",
     category: "Olahraga",
-    notes: "Sub cabang Badminton 2",
+    notes: "Sub cabang Badminton 1",
   },
   {
     id: "badminton-ganda-campuran",
     name: "Badminton: Ganda Campuran",
     date: "Senin, 26 Januari 2026",
     category: "Olahraga",
-    notes: "Sub cabang Badminton 3",
+    notes: "Sub cabang Badminton 2",
   },
   {
     id: "cerdas-cermat",

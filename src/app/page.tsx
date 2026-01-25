@@ -75,7 +75,7 @@ export default function HomePage() {
               </h1>
               <p className="text-lg text-white/70">
                 ITG Campus Olympic Network (ICON) menyatukan 5 program studi
-                dengan 7 cabang lomba. Semua perolehan medali diperbarui real-time
+                dengan 6 cabang lomba. Semua perolehan medali diperbarui real-time
                 agar publik selalu mendapatkan informasi terbaru.
               </p>
               <div className="flex flex-wrap gap-4">
